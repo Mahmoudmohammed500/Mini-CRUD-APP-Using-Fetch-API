@@ -1,0 +1,72 @@
+h1 {
+  color: red;
+}
+
+h2 {
+  color: blue;
+}
+header {
+  background-color: rgba(2, 2, 2, 0.836);
+  padding: 0 3rem;
+  color: azure;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+}
+.Navlink {
+  color: azure;
+  text-decoration: none;
+  margin-right: 1rem;
+}
+.Navlink:hover {
+  color: rgba(240, 255, 255, 0.808);
+}
+.actice {
+  color: rgba(240, 255, 255, 0.808);
+}
+.home {
+  width: 60%;
+  margin: 5rem auto;
+  background-color: hsl(216.73deg 100% 90.39%);
+  padding: 2rem;
+}
+.home h1 {
+  color: hsl(218.46deg 67.24% 22.75%);
+}
+.home p {
+  color: hsl(214.43deg 31.94% 37.45%);
+}
+.Ourproduts {
+  width: 80%;
+  margin: 3rem auto;
+}
+.pagehead {
+  text-align: center;
+  color: rgba(2, 2, 2, 0.555);
+}
+.form {
+  width: 70%;
+  margin: 2rem auto;
+}
+.Details {
+  width: 90%;
+  margin: 1rem auto;
+  padding: 3rem;
+  border: 3px solid rgb(245, 241, 241);
+  color: rgb(129, 125, 125);
+}
+.Details span {
+  color: rgb(84, 136, 82);
+  font-weight: bold;
+}
+footer {
+  background-color: rgba(2, 2, 2, 0.836);
+  color: azure;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
